@@ -73,7 +73,7 @@ Tested the application across invalid inputs and all four BMI categories:
 
 1. Clone the repository:
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/ExhaustedxFoliage/ASSIGNMENT_1_WEB2
    cd bmi-calculator
    ```
 2. Install dependencies:
